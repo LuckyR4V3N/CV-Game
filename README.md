@@ -4,8 +4,8 @@ A playable Game QA portfolio in a pixel-art dungeon. Play as pixel Adrian and ex
 
 ## Play online
 
-- [Interactive Resume · English]([LINK_DO_ANGIELSKIEJ_GRY](https://github.com/LuckyR4V3N/CV-Game/blob/main/CV_GAME_EN.html)
-- [Interactive CV · Polski]([LINK_DO_POLSKIEJ_GRY](https://github.com/LuckyR4V3N/CV-Game/blob/main/CV%20GAME_PL.html)
+- [CV_GAME_EN ·]([English](https://github.com/LuckyR4V3N/CV-Game/blob/main/CV_GAME_EN.html)
+- [CV_GAME_PL ·]([Polish](https://github.com/LuckyR4V3N/CV-Game/blob/main/CV%20GAME_PL.html)
 
 ## Controls
 

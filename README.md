@@ -14,8 +14,6 @@ A playable Game QA portfolio in a pixel-art dungeon. Play as pixel Adrian and ex
 - **Click or tap a board** to walk up to it and read it automatically.
 - On mobile, you can also use the on-screen controls.
 
-## Run locally
-
 ## Contact
 
 [Contact me via LinkedIn](https://linkedin.com/in/adrian-kananowicz-1853891b1)

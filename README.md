@@ -14,6 +14,10 @@ A playable Game QA portfolio in a pixel-art dungeon. Play as pixel Adrian and ex
 - **Click or tap a board** to walk up to it and read it automatically.
 - On mobile, you can also use the on-screen controls.
 
+**Here is an example Checklist performed by me**
+**[Checklist](https://github.com/LuckyR4V3N/CV-Game/blob/main/CHECKLIST_CV_GAME.md)**
+
 ## Contact
 
 [Contact me via LinkedIn](https://linkedin.com/in/adrian-kananowicz-1853891b1)
+

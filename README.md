@@ -16,8 +16,6 @@ A playable Game QA portfolio in a pixel-art dungeon. Play as pixel Adrian and ex
 
 ## Run locally
 
-Open `index.html` for the English version or `pl.html` for the Polish version. Each version runs in a browser from a single HTML file.
-
 ## Contact
 
 [Contact me via LinkedIn](https://linkedin.com/in/adrian-kananowicz-1853891b1)
